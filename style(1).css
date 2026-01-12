@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* box sizing ka matlub hai k padding or border bhi is ma shamil ho jay ga */
+    /* matlub agar ham na width di hai 100px to total with 100px hi raha gi  */
+
+    /* lakin aik hota hia content-box jis ma k border or padding elemtnet ki default bhi a rahi hoti hain jis ki waja sa width
+     ziada tar barh jati hia jis ki waja sa predict karna thora mushkil ho jata hai */
+    font-family: Arial;
+
+}
+
+.navbar {
+    padding: 2%;
+    background-color: #FFFFFF;
+    color: #4C4C4C;
+
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 25px;
+    font-size: 15px;
+    /* font-weight: 100; */
+}
+
+.navbar ul li:hover {
+    color: #D2B79D;
+}
+
+.img-about {
+    margin-bottom: 50px;
+    color: #4C4C4C;
+
+}
+
+.img-about img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.about-us {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    background-color: #FEFEFE;
+
+}
+
+.heading-about {
+    font-size: 40px;
+}
+
+.about-para {
+    width: 37%;
+    font-size: 14px;
+    line-height: 22px;
+    padding-top: 10px;
+    text-align: center;
+}
+
+.delivery-main {
+    background-color: #B2A691;
+    color: #FFFFFD;
+    display: flex;
+    padding-left: 15%;
+    padding-right: 15%;
+    padding-top: 40px;
+    padding-bottom: 100px;
+    justify-content: space-around;
+}
+
+.sustainable {
+    width: 20%;
+}
+
+.sustainable p {
+    padding-top: 20px;
+    font-size: 10px;
+}
+
+.card-part {
+    margin-bottom: 20px;
+}
+
+.head {
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 10px;
+}
+
+.p1 {
+    font-size: 30px;
+    padding-bottom: 10px;
+}
+
+.p2 {
+    font-size: 10px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    margin-left: 15%;
+    margin-right: 15%;
+    gap: 30px;
+    /* width: 60%; */
+}
+
+.cards>p,
+.cards>.img-para {
+    flex: 1 1 0;
+    max-width: 50%;
+}
+
+.cards>p {
+    background-color: #A996BB;
+    color: rgb(246, 244, 248);
+    padding: 20px;
+    font-size: 15px;
+    line-height: 25px;
+    padding-bottom: 60px;
+}
+
+.img-para {
+    padding-top: 50px;
+}
+
+.img-para img {
+    object-fit: contain;
+    border-radius: 50%;
+    width: 90px;
+    height: 90px;
+
+}
+
+.img-para p {
+    font-size: 15px;
+    color: #4C4C4C;
+    line-height: 25px;
+}
+
+.pro-main {
+    margin-top: 30px;
+    background-color: #B2A691;
+    padding-top: 30px;
+    color: #FFFFFD;
+    padding-bottom: 90px;
+}
+
+.problem {
+    text-align: center;
+    color: #FFFFFD;
+}
+
+.problem h6 {
+    padding-bottom: 15px;
+}
+
+.pro-paras {
+    padding-top: 20px;
+    display: flex;
+    margin-left: 15%;
+    margin-right: 15%;
+    gap: 30px;
+}
+
+.social {
+    margin-top: 40px;
+    color: #4C4C4C;
+}
+
+.social h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.pics {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    margin-bottom: 50px;
+
+}
+
+.pics img {
+    height: 140px;
+    width: 140px;
+}
+
+.footer p {
+    background-color: #A996BB;
+    color: #FFFFFD;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    text-align: center;
+}
+
+.footer footer {
+    background-color: #333333;
+    color: #FFFFFD;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+}
